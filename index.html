@@ -1,0 +1,910 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050907">
+
+    <title>NOVA 2.0 | Gaming Experience</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <canvas id="particles"></canvas>
+    <div class="scanlines"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- LOADER -->
+    <div class="loader" id="loader">
+        <div class="loader-logo">NOVA<span>.</span></div>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+        <p>INITIALISATION DU SYSTÈME...</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                NOVA<span>.</span>
+                <small>GAMING SYSTEM</small>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">ACCUEIL</a></li>
+                <li><a href="#about" class="nav-link">UNIVERS</a></li>
+                <li><a href="#features" class="nav-link">FONCTIONS</a></li>
+                <li><a href="#terminal" class="nav-link">TERMINAL</a></li>
+                <li><a href="#game" class="nav-link">MINI-JEU</a></li>
+                <li><a href="#contact" class="nav-link">CONTACT</a></li>
+                <li><a href="#player" class="nav-link">PLAYER</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="soundToggle">♪</button>
+                <button class="icon-btn" id="fullscreenBtn">⛶</button>
+
+                <span class="online-status">
+                    <span class="status-dot"></span>
+                    ONLINE
+                </span>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero section" id="home">
+
+            <div class="hero-content reveal">
+
+                <div class="system-tag">
+                    <span class="blink"></span>
+                    SYSTEM ONLINE // VERSION 2.0
+                </div>
+
+                <p class="hero-small">WELCOME TO THE FUTURE</p>
+
+                <h1>
+                    ENTER THE
+                    <span class="neon-text">NOVA</span>
+                    <span class="outline-text">UNIVERSE</span>
+                </h1>
+
+                <div class="typing-container">
+                    <span>></span>
+                    <span id="typingText"></span>
+                    <span class="typing-cursor">_</span>
+                </div>
+
+                <p class="hero-description">
+                    Plonge dans un univers numérique où technologie,
+                    créativité et puissance ne font qu'un.
+                    Découvre une expérience gaming nouvelle génération.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#features" class="btn btn-primary">
+                        EXPLORER LE SYSTÈME ↗
+                    </a>
+
+                    <a href="#game" class="btn btn-outline">
+                        JOUER MAINTENANT ▶
+                    </a>
+                </div>
+
+                <div class="hero-meta">
+                    <div>
+                        <span class="meta-number">01</span>
+                        <span class="meta-label">NEXT GENERATION</span>
+                    </div>
+
+                    <div>
+                        <span class="meta-number">100%</span>
+                        <span class="meta-label">DIGITAL EXPERIENCE</span>
+                    </div>
+
+                    <div>
+                        <span class="meta-number">24/7</span>
+                        <span class="meta-label">SYSTEM ACTIVE</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- NOVA CORE -->
+            <div class="hero-visual reveal">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+
+                <div class="core">
+                    <div class="core-inner">
+                        <span>N</span>
+                    </div>
+                </div>
+
+                <div class="floating-panel panel-top">
+                    <span class="panel-label">SYSTEM STATUS</span>
+                    <strong>OPERATIONAL</strong>
+                    <span class="panel-green">● ALL SYSTEMS GO</span>
+                </div>
+
+                <div class="floating-panel panel-bottom">
+                    <span class="panel-label">NOVA ENGINE</span>
+                    <strong>v2.0.26</strong>
+
+                    <div class="mini-bars">
+                        <i></i><i></i><i></i><i></i><i></i>
+                        <i></i><i></i><i></i><i></i><i></i>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <div class="scroll-line"></div>
+            </div>
+
+        </section>
+
+        <!-- TICKER -->
+        <div class="ticker">
+            <div class="ticker-track">
+                <span>NOVA SYSTEM</span> ✦
+                <span>FUTURE IS NOW</span> ✦
+                <span>GAMING EXPERIENCE</span> ✦
+                <span>LEVEL UP</span> ✦
+                <span>NOVA SYSTEM</span> ✦
+                <span>FUTURE IS NOW</span> ✦
+                <span>GAMING EXPERIENCE</span> ✦
+                <span>LEVEL UP</span> ✦
+            </div>
+        </div>
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+
+            <div class="section-heading reveal">
+                <span class="section-index">// 01 — THE UNIVERSE</span>
+                <h2>MORE THAN <span>A WEBSITE.</span></h2>
+
+                <p>
+                    Un environnement numérique conçu pour repousser
+                    les limites de l'expérience interactive.
+                </p>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-main glass-card reveal">
+
+                    <div class="card-top">
+                        <span>01 / NOVA CORE</span>
+                        <span class="green-dot"></span>
+                    </div>
+
+                    <div class="about-symbol">✦</div>
+
+                    <h3>THE NEXT LEVEL</h3>
+
+                    <p>
+                        NOVA est un univers gaming expérimental.
+                        Une interface immersive qui combine esthétique
+                        futuriste, technologie web et interactions.
+                    </p>
+
+                    <div class="card-footer">
+                        <span>CORE ENGINE</span>
+                        <span>ACTIVE</span>
+                    </div>
+
+                </div>
+
+                <div class="about-side">
+
+                    <div class="glass-card mini-card reveal">
+                        <span class="mini-icon">◈</span>
+                        <h3>PERFORMANCE</h3>
+                        <p>Une expérience fluide et responsive.</p>
+                    </div>
+
+                    <div class="glass-card mini-card reveal">
+                        <span class="mini-icon">⌘</span>
+                        <h3>TECHNOLOGY</h3>
+                        <p>Des fonctionnalités interactives.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FEATURES -->
+        <section class="section features-section" id="features">
+
+            <div class="section-heading reveal">
+                <span class="section-index">// 02 — SYSTEM FEATURES</span>
+                <h2>POWERFUL <span>FEATURES.</span></h2>
+                <p>Découvre les technologies qui alimentent l'univers NOVA.</p>
+            </div>
+
+            <div class="features-grid">
+
+                <div class="glass-card feature-card reveal">
+                    <span class="mini-icon">◈</span>
+                    <span class="feature-number">01</span>
+                    <h3>HIGH PERFORMANCE</h3>
+                    <p>Une interface optimisée pour une expérience rapide et fluide.</p>
+                    <span class="feature-status">● SYSTEM ACTIVE</span>
+                </div>
+
+                <div class="glass-card feature-card reveal">
+                    <span class="mini-icon">⌘</span>
+                    <span class="feature-number">02</span>
+                    <h3>SMART INTERACTION</h3>
+                    <p>Des animations et des interactions pour une navigation immersive.</p>
+                    <span class="feature-status">● SYSTEM ACTIVE</span>
+                </div>
+
+                <div class="glass-card feature-card reveal">
+                    <span class="mini-icon">⚡</span>
+                    <span class="feature-number">03</span>
+                    <h3>FUTURE DESIGN</h3>
+                    <p>Un univers visuel futuriste avec des effets néon et holographiques.</p>
+                    <span class="feature-status">● SYSTEM ACTIVE</span>
+                </div>
+
+                <div class="glass-card feature-card reveal">
+                    <span class="mini-icon">◎</span>
+                    <span class="feature-number">04</span>
+                    <h3>RESPONSIVE SYSTEM</h3>
+                    <p>Une expérience adaptée aux ordinateurs, tablettes et smartphones.</p>
+                    <span class="feature-status">● SYSTEM ACTIVE</span>
+                </div>
+
+            </div>
+        </section>
+
+        
+<!-- NOVA TERMINAL 3.0 -->
+
+<section class="section terminal-section" id="terminal">
+
+    <div class="section-heading reveal">
+        <span class="section-index">// 03 — DEVELOPER CONSOLE</span>
+        <h2>NOVA <span>TERMINAL 3.0.</span></h2>
+        <p>Un centre de commande interactif pour explorer le système NOVA.</p>
+    </div>
+
+    <div class="nova-terminal reveal" id="novaTerminal">
+
+        <!-- HEADER -->
+        <div class="nt-header">
+
+            <div class="nt-window-controls">
+                <i class="red"></i>
+                <i class="yellow"></i>
+                <i class="green"></i>
+            </div>
+
+            <div class="nt-window-title">
+                <span>⌘</span> NOVA_TERMINAL.exe
+            </div>
+
+            <div class="nt-header-status">
+                <span class="nt-status-dot"></span>
+                ONLINE
+            </div>
+
+        </div>
+
+        <!-- TOOLBAR -->
+        <div class="nt-toolbar">
+
+            <div class="nt-toolbar-left">
+                <span>USER: NOVA_GUEST</span>
+                <span>ENGINE: 3.0.0</span>
+            </div>
+
+            <div class="nt-themes">
+                <button class="nt-theme active" data-theme="green" title="Green"></button>
+                <button class="nt-theme blue" data-theme="blue" title="Blue"></button>
+                <button class="nt-theme red" data-theme="red" title="Red"></button>
+            </div>
+
+        </div>
+
+        <!-- TERMINAL OUTPUT -->
+         <h1><strong>le terminal ne marche pas</strong></h1>
+        <div
+            class="nt-output"
+            id="ntOutput"
+            role="log"
+            aria-live="polite"
+            aria-label="Terminal output"
+        >
+
+            <div class="nt-banner">
+                <pre>
+ _   _  _____  _   _   ___
+| \ | ||  _  || | | | / _ \
+|  \| || | | || | | |/ /_\ \
+| . ` || | | || | | ||  _  |
+| |\  |\ \_/ /| |_| || | | |
+\_| \_/ \___/  \___/ \_| |_/
+                </pre>
+                <p>NOVA DEVELOPER TERMINAL v3.0.0</p>
+                <p>Type <span>help</span> to explore available commands.</p>
+            </div>
+
+            <div class="nt-success">
+                [OK] NOVA ENGINE INITIALIZED
+            </div>
+
+            <div class="nt-success">
+                [OK] DEVELOPER ENVIRONMENT READY
+            </div>
+
+            <p class="nt-muted">------------------------------------------</p>
+
+        </div>
+
+        <!-- INPUT -->
+        <form class="nt-input-area" id="ntForm">
+
+            <div class="nt-prompt">
+                <span>NOVA</span>
+                <span class="nt-prompt-separator">@</span>
+                <span>SYSTEM</span>
+                <span class="nt-prompt-path">:~$</span>
+            </div>
+
+            <input
+                type="text"
+                id="ntInput"
+                placeholder="Enter command..."
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                aria-label="Terminal command"
+            >
+
+            <button type="submit" id="ntExecute">
+                EXECUTE ↗
+            </button>
+
+        </form>
+
+        <!-- FOOTER -->
+        <div class="nt-footer">
+            <span>↑ ↓ HISTORY</span>
+            <span>TAB AUTOCOMPLETE</span>
+            <span id="ntClock">--:--:--</span>
+        </div>
+
+    </div>
+
+    <!-- QUICK COMMANDS -->
+    <div class="nt-quick-commands reveal">
+
+        <span>QUICK COMMANDS :</span>
+
+        <button data-command="help">help</button>
+        <button data-command="neofetch">neofetch</button>
+        <button data-command="matrix">matrix</button>
+        <button data-command="hack">hack</button>
+        <button data-command="clear">clear</button>
+
+    </div>
+
+</section>
+
+<!-- MATRIX OVERLAY -->
+<div class="nt-matrix-overlay" id="ntMatrixOverlay">
+    <canvas id="ntMatrixCanvas"></canvas>
+    <div class="nt-matrix-label">NOVA MATRIX SIMULATION</div>
+    <button id="ntMatrixClose">EXIT SIMULATION ✕</button>
+</div>
+
+<!-- HACK SIMULATION -->
+<div class="nt-hack-overlay" id="ntHackOverlay">
+    <div class="nt-hack-content">
+        <div class="nt-hack-title">NOVA SECURITY SIMULATION</div>
+        <div id="ntHackText"></div>
+        <div class="nt-hack-progress">
+            <div id="ntHackProgress"></div>
+        </div>
+        <span>DEMO MODE — NO SYSTEM ACCESS</span>
+        <button id="ntHackClose">CLOSE SIMULATION</button>
+    </div>
+</div>
+
+
+        <!-- MINI GAME -->
+        <section class="section game-section" id="game">
+
+            <div class="section-heading reveal">
+                <span class="section-index">// 04 — ARCADE ZONE</span>
+                <h2>TEST YOUR <span>REFLEXES.</span></h2>
+                <p>Un petit défi pour tester ta vitesse de réaction.</p>
+            </div>
+
+            <div class="game-container glass-card reveal">
+
+                <div class="game-top">
+                    <span>REACTION TEST v1.0</span>
+                    <span class="game-status" id="gameStatus">READY TO PLAY</span>
+                </div>
+
+                <div class="game-screen" id="gameScreen">
+
+                    <div class="game-intro" id="gameIntro">
+                        <div class="game-icon">⚡</div>
+                        <h3>READY PLAYER ONE?</h3>
+                        <p>Clique sur le bouton lorsque la zone devient verte.</p>
+                        <button class="btn btn-primary" id="startGame">
+                            START GAME ▶
+                        </button>
+                    </div>
+
+                    <div class="game-result" id="gameResult">
+                        <span>YOUR REACTION TIME</span>
+                        <strong id="reactionTime">0 ms</strong>
+                        <button class="btn btn-primary" id="restartGame">
+                            PLAY AGAIN ↗
+                        </button>
+                    </div>
+
+                    <button class="reaction-target" id="reactionTarget">
+                        WAIT...
+                    </button>
+
+                </div>
+
+                <div class="game-stats">
+                    <div>
+                        <span>BEST SCORE</span>
+                        <strong id="bestScore">---</strong>
+                    </div>
+
+                    <div>
+                        <span>LAST SCORE</span>
+                        <strong id="lastScore">---</strong>
+                    </div>
+
+                    <div>
+                        <span>ATTEMPTS</span>
+                        <strong id="attempts">0</strong>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+<!-- NOVA PLAYER PROFILE -->
+
+<section class="section player-section" id="player">
+
+    <div class="section-heading reveal">
+        <span class="section-index">// 05 — PLAYER IDENTITY</span>
+        <h2>YOUR <span>PLAYER PROFILE.</span></h2>
+        <p>Découvre tes statistiques, ton évolution et tes récompenses dans NOVA.</p>
+    </div>
+
+    <div class="player-dashboard reveal">
+
+        <!-- PROFILE HEADER -->
+        <div class="player-header">
+
+            <div class="player-avatar-wrapper">
+                <div class="player-avatar" id="playerAvatar">N</div>
+                <span class="player-online"></span>
+            </div>
+
+            <div class="player-identity">
+                <span class="player-label">NOVA PLAYER ID</span>
+                <h3 id="playerName">NOVA_GUEST</h3>
+                <span class="player-rank" id="playerRank">◈ ROOKIE PLAYER</span>
+                <p id="playerId">ID: NOVA-2026-001</p>
+            </div>
+
+            <button class="player-edit-btn" id="editPlayer">
+                ✎ EDIT PROFILE
+            </button>
+
+        </div>
+
+        <!-- LEVEL / XP -->
+        <div class="player-level-card">
+
+            <div class="level-top">
+                <div>
+                    <span class="player-label">CURRENT LEVEL</span>
+                    <strong id="playerLevel">LVL 01</strong>
+                </div>
+
+                <div class="xp-info">
+                    <span id="playerXP">0 XP</span>
+                    <small id="nextXP">1000 XP NEXT LEVEL</small>
+                </div>
+            </div>
+
+            <div class="xp-bar">
+                <div class="xp-progress" id="xpProgress"></div>
+            </div>
+
+            <div class="xp-bottom">
+                <span>LEVEL PROGRESSION</span>
+                <span id="xpPercentage">0%</span>
+            </div>
+
+        </div>
+
+        <!-- STATISTICS -->
+        <div class="player-stats">
+
+            <div class="player-stat glass-card">
+                <span class="stat-icon">🎮</span>
+                <span class="stat-title">GAMES PLAYED</span>
+                <strong id="playerGames">0</strong>
+                <small>TOTAL MATCHES</small>
+            </div>
+
+            <div class="player-stat glass-card">
+                <span class="stat-icon">⚡</span>
+                <span class="stat-title">BEST REACTION</span>
+                <strong id="playerReaction">---</strong>
+                <small>REACTION RECORD</small>
+            </div>
+
+            <div class="player-stat glass-card">
+                <span class="stat-icon">🏆</span>
+                <span class="stat-title">ACHIEVEMENTS</span>
+                <strong id="playerAchievements">0</strong>
+                <small>UNLOCKED AWARDS</small>
+            </div>
+
+            <div class="player-stat glass-card">
+                <span class="stat-icon">⭐</span>
+                <span class="stat-title">TOTAL XP</span>
+                <strong id="playerTotalXP">0</strong>
+                <small>EXPERIENCE POINTS</small>
+            </div>
+
+        </div>
+
+        <!-- ACHIEVEMENTS -->
+        <div class="player-achievements">
+
+            <div class="player-section-title">
+                <div>
+                    <span class="player-label">// PLAYER REWARDS</span>
+                    <h3>ACHIEVEMENTS</h3>
+                </div>
+
+                <span class="achievement-count" id="achievementCount">
+                    0 / 4 UNLOCKED
+                </span>
+            </div>
+
+            <div class="achievement-grid">
+
+                <div class="achievement locked" id="achievementFirst">
+                    <span>🎮</span>
+                    <strong>FIRST GAME</strong>
+                    <small>Play your first game</small>
+                    <i>LOCKED</i>
+                </div>
+
+                <div class="achievement locked" id="achievementFast">
+                    <span>⚡</span>
+                    <strong>LIGHTNING</strong>
+                    <small>Reaction under 300 ms</small>
+                    <i>LOCKED</i>
+                </div>
+
+                <div class="achievement locked" id="achievementPro">
+                    <span>🔥</span>
+                    <strong>PRO PLAYER</strong>
+                    <small>Reach level 5</small>
+                    <i>LOCKED</i>
+                </div>
+
+                <div class="achievement locked" id="achievementLegend">
+                    <span>👑</span>
+                    <strong>LEGEND</strong>
+                    <small>Reach level 10</small>
+                    <i>LOCKED</i>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="player-footer">
+            <span>◈ NOVA PLAYER SYSTEM</span>
+            <span>PLAYER STATUS: <strong>ACTIVE</strong></span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EDIT PLAYER MODAL -->
+
+<div class="player-modal" id="playerModal">
+
+    <div class="player-modal-content">
+
+        <button class="player-modal-close" id="closePlayerModal">✕</button>
+
+        <span class="section-index">// PLAYER CONFIGURATION</span>
+        <h3>EDIT YOUR <span>PROFILE.</span></h3>
+
+        <label for="editPlayerName">PLAYER NAME</label>
+        <input type="text" id="editPlayerName"
+               maxlength="18" placeholder="Enter your nickname">
+
+        <label for="editPlayerAvatar">AVATAR INITIAL</label>
+        <input type="text" id="editPlayerAvatar"
+               maxlength="2" placeholder="N">
+
+        <button class="btn btn-primary" id="savePlayer">
+            SAVE PROFILE ↗
+        </button>
+
+    </div>
+
+</div>
+
+<!-- NOVA AI SECTION -->
+
+<section class="section nova-ai-section" id="nova-ai">
+
+    <div class="section-heading reveal">
+        <span class="section-index">// 05 — ARTIFICIAL INTELLIGENCE</span>
+        <h2>MEET <span>NOVA AI.</span></h2>
+        <p>Ton assistant numérique personnel est prêt à communiquer.</p>
+    </div>
+
+    <div class="ai-dashboard reveal">
+
+        <!-- SIDEBAR -->
+        <aside class="ai-sidebar">
+
+            <div class="ai-brand">
+                <div class="ai-logo">N<span>.</span></div>
+                <div>
+                    <strong>NOVA AI</strong>
+                    <small>INTELLIGENCE SYSTEM</small>
+                </div>
+            </div>
+
+            <button class="ai-new-chat" id="aiNewChat">
+                <span>＋</span> NEW CONVERSATION
+            </button>
+
+            <div class="ai-sidebar-title">SYSTEM</div>
+
+            <div class="ai-menu-item active">
+                <span>◈</span> AI ASSISTANT
+            </div>
+
+            <div class="ai-menu-item">
+                <span>⌘</span> NOVA ENGINE
+            </div>
+
+            <div class="ai-menu-item">
+                <span>⚡</span> QUICK COMMANDS
+            </div>
+
+            <div class="ai-sidebar-bottom">
+                <span class="ai-online-dot"></span>
+                SYSTEM ONLINE
+                <small>VERSION 1.0.0</small>
+            </div>
+
+        </aside>
+
+        <!-- CHAT AREA -->
+        <div class="ai-main">
+
+            <div class="ai-chat-header">
+
+                <div class="ai-profile">
+                    <div class="ai-avatar">N</div>
+
+                    <div>
+                        <strong>NOVA ASSISTANT</strong>
+                        <span>
+                            <i></i> ONLINE
+                        </span>
+                    </div>
+                </div>
+
+                <div class="ai-header-actions">
+                    <span>MODEL: NOVA-LOCAL</span>
+                    <button id="aiClear" title="Effacer la conversation">
+                        ↻
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- MESSAGES -->
+            <div class="ai-messages" id="aiMessages" aria-live="polite">
+
+                <div class="ai-date">
+                    <span></span>
+                    NEW SESSION
+                    <span></span>
+                </div>
+
+                <div class="ai-message assistant-message">
+
+                    <div class="message-avatar">N</div>
+
+                    <div class="message-content">
+
+                        <div class="message-author">
+                            NOVA AI
+                            <span>JUST NOW</span>
+                        </div>
+
+                        <div class="message-bubble">
+                            <p>Bonjour, utilisateur ! 👋</p>
+                            <p>
+                                Je suis <strong>NOVA AI</strong>, ton assistant
+                                numérique. Je suis prêt à répondre à tes questions
+                                et à t'aider à explorer l'univers NOVA.
+                            </p>
+                            <p>Que souhaites-tu découvrir aujourd'hui ?</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- QUICK PROMPTS -->
+            <div class="ai-suggestions" id="aiSuggestions">
+                <button data-prompt="Présente-moi l'univers NOVA">◈ Présente NOVA</button>
+                <button data-prompt="Quelles sont tes fonctionnalités ?">⚡ Fonctionnalités</button>
+                <button data-prompt="Aide-moi avec mon site web">⌘ Aide web</button>
+            </div>
+
+            <!-- INPUT -->
+            <form class="ai-input-area" id="aiForm">
+
+                <div class="ai-input-wrapper">
+
+                    <span class="ai-input-icon">›</span>
+
+                    <input
+                        type="text"
+                        id="aiInput"
+                        placeholder="Écris ton message à NOVA AI..."
+                        autocomplete="off"
+                        maxlength="1000"
+                        aria-label="Message pour NOVA AI"
+                    >
+
+                    <button type="submit" id="aiSend" aria-label="Envoyer">
+                        ↗
+                    </button>
+
+                </div>
+
+                <div class="ai-input-footer">
+                    <span>ENTER ↵ TO SEND</span>
+                    <span>POWERED BY NOVA SYSTEM</span>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+
+            <div class="contact-content reveal">
+
+                <span class="section-index">// 05 — CONNECTION</span>
+
+                <h2>JOIN THE <span>NOVA</span><br>UNIVERSE.</h2>
+
+                <p>
+                    Prêt à découvrir une nouvelle dimension numérique ?
+                    Connecte-toi avec l'univers NOVA.
+                </p>
+
+                <a href="mailto:contact@nova.com" class="btn btn-primary">
+                    CONTACT THE SYSTEM ↗
+                </a>
+
+            </div>
+
+            <div class="contact-decoration">
+                <div class="contact-circle"></div>
+                <div class="contact-circle second"></div>
+                <span>NOVA.</span>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <a href="#home" class="logo">
+                NOVA<span>.</span>
+                <small>GAMING SYSTEM</small>
+            </a>
+
+            <p>
+                THE FUTURE IS NOT A DESTINATION.<br>
+                IT'S AN EXPERIENCE.
+            </p>
+
+            <div class="footer-links">
+                <a href="#home">HOME</a>
+                <a href="#about">UNIVERSE</a>
+                <a href="#features">FEATURES</a>
+                <a href="#game">ARCADE</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 NOVA GAMING SYSTEM. ALL RIGHTS RESERVED.</span>
+            <span>DESIGNED FOR THE FUTURE <span class="footer-green">✦</span></span>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="nova-ai.js"></script>
+    <script src="nova-terminal.js"></script>
+    <script src="nova-player.js"></script>
+
+</body>
+</html>
+
