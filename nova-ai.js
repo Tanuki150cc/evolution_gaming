@@ -162,7 +162,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 "/clear — Effacer la conversation.",
                 "/status — Vérifier le système.",
                 "/joke — Une petite blague.",
-                "/creator — Informations sur NOVA."
+                "/creator — Informations sur NOVA.",
+                "/terminal - Info terminal"
             ];
         }
 
@@ -214,6 +215,14 @@ document.addEventListener("DOMContentLoaded", () => {
             ];
 
             return [jokes[Math.floor(Math.random() * jokes.length)]];
+        }
+
+if (text === "/terminal") {
+            const terminal = [
+                "le nova terminal n'est pas en état de fonctionner."
+            ];
+
+            return [terminal[Math.floor(Math.random() * terminal.length)]];
         }
 
         if (text === "/clear") {
